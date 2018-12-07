@@ -18,5 +18,21 @@ Lindon = Edhel + Aqua<br>
 Gundabad = Orchoth + Venenum<br>
 Angmar = Orchoth + Vitium<br>
 Druardh (Woodland Realms) = Edhel + Arbor<br>
-
---Under Construction--
+Dolguldur = Orchoth + Spiritus<br>
+Dale = Abonnen + Permutatio<br>
+Angdol (Iron Hills) = Nauglin + Perfodio<br>
+Lothlorien = Edhel + Auram<br>
+Dunland = Abonnen + Perditio<br>
+Isengard = Mornogol + Praecantatio<br>
+Fangorn = Onodrim + Arbor<br>
+Rohan = Abonnen + Bestia<br>
+Gondor = Abonnen + Ordo<br>
+Mordor = Orchoth + Telum<br>
+Dorwinion = Abonnen + Edhel<br>
+Rhudel = Abonnen + Fames<br>
+Harad (Near Harad) = Abonnen + Ignis<br>
+Morwaith = Abonnen + Venenum<br>
+Taurethrim = Abonnen + Arbor<br>
+Pertorog (Half Trolls) = Abonnen + Torog<br>
+Utumno = Valaraukar + Alienis<br>
+Nazgul = Angmar + Spritus
